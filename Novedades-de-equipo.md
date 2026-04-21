@@ -1,5 +1,3 @@
-# Novedades de equipo
-
 ## Integrantes
 
 * Valdivia, Jesica Paola — GitHub: @jesivaldi
