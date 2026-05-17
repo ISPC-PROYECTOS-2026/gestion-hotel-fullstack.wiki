@@ -1,1 +1,1 @@
-https://docs.google.com/document/d/1nVeG5Oka1o30L2V3uHi5CzQBaErgQQA1k5Q6NCYYxcE/edit?tab=t.0
+Link al documentos Casos de Uso: https://docs.google.com/document/d/1nVeG5Oka1o30L2V3uHi5CzQBaErgQQA1k5Q6NCYYxcE/edit?tab=t.0
