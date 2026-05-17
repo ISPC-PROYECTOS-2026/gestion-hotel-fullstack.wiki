@@ -11,4 +11,5 @@
 ## Novedades
 
 **Fernández, Juan Alejandro** tuvo que dejar la tecnicatura.
+
 **Fúnez, Leonardo Miguel Enrique** no va a poder cursar FullStack.
