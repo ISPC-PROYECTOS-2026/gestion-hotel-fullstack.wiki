@@ -1,4 +1,6 @@
-#Evidencia 3
+# Evidencia 3
+
+
 **Claude (Programación):** La utilice principalmente para temas relacionados con flexbox, ya que a veces las cosas no quedaban como yo quería y no sabia como hacerlo, también para que las imágenes queden bien, por ejemplo la imagen de fondo en la landing page.
 
 
@@ -9,7 +11,9 @@
 
 
 
-#Evidencia 4
+# Evidencia 4
+
+
 **Claude (Programación):** La utilice durante esta evidencia, sobre todo para las validaciones personalizadas en el formulario de registro.
 
 
